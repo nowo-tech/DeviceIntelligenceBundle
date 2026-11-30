@@ -25,7 +25,7 @@ final class UserKitAdaptersTest extends TestCase
         $adapter = new DeviceIntelligenceUserKitEraser($eraser, new UserIdentifierSubjectResolver());
 
         self::assertSame('device_intelligence', $adapter->getKey());
-        self::assertGreaterThanOrEqual(100, DeviceIntelligenceUserKitEraser::PRIORITY);
+        self::assertGreaterThanOrEqual(100, (new \ReflectionClassConstant(DeviceIntelligenceUserKitEraser::class, 'PRIORITY'))->getValue());
         self::assertTrue($adapter->supports(new stdClass()));
 
         // Original identifier, current identifier and Beacon's previous_email, each once.
