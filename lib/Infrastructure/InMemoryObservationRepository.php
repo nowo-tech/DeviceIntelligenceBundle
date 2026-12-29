@@ -44,6 +44,7 @@ final class InMemoryObservationRepository implements ObservationRepositoryInterf
         $n = 0;
         foreach ($this->rows as $id => $row) {
             if ($row->createdAt < $cutoff) {
+                // @igor-ignore - removal side of the per-request store filled in save(); reset() clears it on every main request (kernel.reset + RequestStateResetSubscriber, W-01)
                 unset($this->rows[$id]);
                 ++$n;
             }
