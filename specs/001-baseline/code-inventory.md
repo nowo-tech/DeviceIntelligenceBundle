@@ -2,7 +2,7 @@
 
 **Package**: `nowo-tech/device-intelligence-bundle`  
 **Last audited**: 2026-11-27 (1.7 private EM, 1.9 GDPR ports, 1.9.2 exact ids, 1.10 transaction runner)  
-**Production units**: **228/228**  
+**Production units**: **233/233**  
 **Audit command**: count `lib/**/*.php` + `src/**/*.php` + `src/**/*.twig` + `src/**/*.svg` + `src/Resources/translations/*.yaml` + `src/Resources/assets/src/**/*.ts` (exclude `src/Resources/assets/tests/**`).
 
 ## Scope notes

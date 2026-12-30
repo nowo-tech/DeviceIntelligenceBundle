@@ -210,9 +210,9 @@ find src/Resources/translations -name '*.yaml' | wc -l
 find src/Resources/assets/src -name '*.ts' | wc -l
 ```
 
-The **Total production sources** row in `code-inventory.md` must match this count (**206** = 115 + 62 + 1 + 1 + 7 + 20).
+The **Total production sources** row in `code-inventory.md` must match this count (**233** = 120 + 84 + 1 + 1 + 7 + 20).
 
-In **DeviceIntelligenceBundle**, the baseline inventory covers **206/206** files — see [`specs/001-baseline/code-inventory.md`](../specs/001-baseline/code-inventory.md). Vite `device-intelligence.min.js` (+ `.map`) is `FR-BUILD-001` output, not an extra row.
+In **DeviceIntelligenceBundle**, the baseline inventory covers **233/233** files — see [`specs/001-baseline/code-inventory.md`](../specs/001-baseline/code-inventory.md). Vite `device-intelligence.min.js` (+ `.map`) is `FR-BUILD-001` output, not an extra row.
 
 ---
 
