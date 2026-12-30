@@ -355,7 +355,7 @@ No configuration or schema change. **Standard hosts: nothing to change.**
   automatically, so an account erasure now also deletes the person's device rows (see the CHANGELOG "Behaviour change").
 - **Export section key clash:** UserKit's `PersonalDataExporter` throws a `LogicException` ("Duplicate personal data
   export section") when two providers use the same section key, so the whole personal-data export fails after the
-  update if your application already ships a `devices` provider (e.g. Beacon's `DevicesExportProvider`). In the same
+  update if your application already ships a `devices` provider (for example the host application's own export provider). In the same
   upgrade, remove your own provider (and your own `device_intelligence` eraser, which would only find nothing), or set
   `nowo_device_intelligence.personal_data.enabled: false` to keep yours.
 
